@@ -1,4 +1,4 @@
 - insert:
-    - id: local-one-click-side-chat
-      name: '@local/dsh-side-chat'
+    - id: local-temp-side-chat
+      name: '@local/dsh-temp-side-chat'
       config: {}
